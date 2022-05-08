@@ -1,6 +1,6 @@
-#Pruebas E2E con Cypress
+# Pruebas E2E con Cypress
 
-##PROS
+## PROS
 * Fácil de instalar y empezar a automatizar. 
 * Registro de todas las acciones realizadas para facilitar el debugging de las pruebas.
 * Toma de screenshots y video de las pruebas.
@@ -8,13 +8,13 @@
 * Buena cantidad de documentación.
 * Es gratuito
 
-##CONTRAS
+## CONTRAS
 * El dashboard tiene ciertas restricciones
 * No es recomendable usar el patrón Page Object Model
 
-#Pruebas E2E con Kraken
+# Pruebas E2E con Kraken
 
-##PROS
+## PROS
 * Permite reproducir al tiempo varios escenarios de prueba, permitiendo así simular interacción entre varios usuarios.
 * Permite enviar y recibir señales.
 * Permite inducir aleatoriedad sobre los eventos. De esta manera se evita el sesgo en las pruebas
@@ -27,7 +27,7 @@
 * Es gratuito
 
 
-##CONTRAS
+## CONTRAS
 * Las funcionalidades se limitan a lo que los usuarios pueden hacer en la aplicación, pues opera con modalidad de caja negra
 * No graba video de las pruebas realizadas
 * Al realizar varios escenarios de prueba, se dificulta estructurar cada uno en un archivo
