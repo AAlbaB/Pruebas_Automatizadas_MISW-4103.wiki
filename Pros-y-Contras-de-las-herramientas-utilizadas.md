@@ -6,11 +6,13 @@
 * Toma de screenshots y video de las pruebas.
 * Utilización del dashboard que brinda ventajas para  realizar reportes de las pruebas. 
 * Buena cantidad de documentación.
-* Es gratuito
+* Posee espera automática.
 
 ### CONTRAS
 * El dashboard tiene ciertas restricciones
 * No es recomendable usar el patrón Page Object Model
+* Únicamente es soportado en JavaScript.
+* No soporta ejecución remota.
 
 # Pruebas E2E con Kraken
 
